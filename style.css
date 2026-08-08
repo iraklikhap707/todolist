@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+   width: 97%;
+   min-height: 10vh;
+   padding: 10px;
+   background-color: white;
+   display: flex;
+  
+}
+.todo-app{
+    width: 20%;
+    max-height: 540px;
+    margin: 100px auto 20px;
+    padding: 40px 30px;
+    border-radius: 10px;
+    background-color: aqua;
+}
+.todo-app h2{
+    color: black;
+    display: flex;
+     align-items: center;
+}
+.todo-app h2 img{
+width: 20px;
+margin-left: 10px;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    
+    margin-bottom: 20px;
+    
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    background-color: white;
+    border-radius: 20px;
+}
+button{
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100px;
+    background-color: tomato;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 28px;
+}
+ul li span{
+  margin-left: 100px;
+   font-size: 30px;
+   flex-wrap: wrap;
+    text-align: center;
+    
+}
+
+ul li{
+font-size: 30px;
+list-style: none;
+   
+user-select: none;
+cursor: pointer;
+position: relative; 
+}
